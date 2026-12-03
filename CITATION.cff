@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: >-
+  If you use this unpublished research project, please cite it as described here.
+title: "Cross-Source Affected-Version Inconsistency Analysis"
+type: generic
+version: 0.1.0
+abstract: >-
+  Proposed and ongoing empirical research measuring affected-version inconsistencies
+  across open-source vulnerability advisories in the npm and PyPI ecosystems. The
+  40-case manual validation is pending. No publication venue or DOI has been assigned.

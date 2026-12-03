@@ -1,0 +1,5 @@
+ecosystem,source_pair,matched_vulnerability_package_keys,source_a_keys,source_b_keys,coverage_of_source_a,coverage_of_source_b,comparable_version_pairs,noncomparable_version_pairs
+PyPI,github|gitlab_legacy,4608,4678,4837,0.9850363403163745,0.9526566053338846,4246,490
+PyPI,github|pypa,1886,4678,2202,0.4031637451902522,0.8564940962761126,1856,30
+PyPI,gitlab_legacy|pypa,1917,4837,2202,0.39632003307835434,0.8705722070844687,1882,35
+npm,github|gitlab_legacy,2696,2903,4168,0.9286944540130899,0.6468330134357005,2568,490

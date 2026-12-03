@@ -1,0 +1,5 @@
+source,github,pypa,gitlab_legacy,nvd
+github,self,1842/1856,6435/6814,no eligible comparisons
+pypa,1842/1856,self,1834/1882,no eligible comparisons
+gitlab_legacy,6435/6814,1834/1882,self,no eligible comparisons
+nvd,no eligible comparisons,no eligible comparisons,no eligible comparisons,self

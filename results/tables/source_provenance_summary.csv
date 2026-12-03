@@ -1,0 +1,4 @@
+source_pair,confirmed_shared_origin,distinct_documented_origin,unknown
+github|gitlab_legacy,6435,0,379
+github|pypa,1842,0,14
+gitlab_legacy|pypa,1834,0,48

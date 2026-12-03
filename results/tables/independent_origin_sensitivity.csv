@@ -1,0 +1,4 @@
+source_pair,n_comparable,disagreements,disagreement_rate,mean_jaccard,median_jaccard
+github|gitlab_legacy,379,110,0.29023746701846964,0.18054801279193664,0.0
+github|pypa,14,3,0.21428571428571427,0.13476345083487942,0.0
+gitlab_legacy|pypa,48,9,0.1875,0.1544699360692207,0.0

@@ -1,0 +1,14 @@
+{
+  "nvd_records": 170006,
+  "records_with_cpe_matches": 136426,
+  "unique_vendor_product_pairs": 17229,
+  "primary_package_mappings": 0,
+  "excluded_records": 170006,
+  "records_by_publication_year": {
+    "2021": 21950,
+    "2022": 26431,
+    "2023": 30949,
+    "2024": 40704,
+    "2025": 49972
+  }
+}

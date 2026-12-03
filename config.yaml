@@ -1,0 +1,21 @@
+study:
+  start_date: "2021-01-01"
+  end_date: "2025-12-31"
+  planned_retrieval_cutoff: "2026-12-02"
+  random_seed: 5072026
+  ecosystems: [npm, PyPI]
+sources:
+  github: https://github.com/github/advisory-database.git
+  pypa: https://github.com/pypa/advisory-database.git
+  gitlab_legacy: https://gitlab.com/gitlab-org/security-products/gemnasium-db.git
+  nvd_api: https://services.nvd.nist.gov/rest/json/cves/2.0
+  npm_registry: https://registry.npmjs.org
+  pypi_registry: https://pypi.org/pypi
+paths:
+  raw: data/raw
+  processed: data/processed
+  validation: data/validation
+  tables: results/tables
+  figures: results/figures
+  models: results/models
+  logs: logs

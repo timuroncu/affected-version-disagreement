@@ -1,0 +1,6 @@
+source,ecosystem,raw_advisory_files_source_total,eligible_advisory_ids,eligible_vulnerability_package_rows,unique_vulnerability_package_keys,keys_matched_to_any_other_source
+github,PyPI,38216,3732,8050,4678,4608
+github,npm,38216,2639,3626,2903,2696
+gitlab_legacy,PyPI,20317,3925,4935,4837,4639
+gitlab_legacy,npm,20317,3922,4298,4168,2696
+pypa,PyPI,7943,2204,2204,2202,1917

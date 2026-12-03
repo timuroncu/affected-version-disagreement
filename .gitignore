@@ -1,0 +1,37 @@
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*
+
+# Python and Node environments/caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+node_modules/
+
+# Raw source snapshots and local logs
+/data/raw/
+/logs/
+*.log
+*.tmp
+*.temp
+.DS_Store
+
+# Row-level source and registry data: contains third-party content/provenance
+/data/processed/canonical_advisories*
+/data/processed/canonical_vulnerability_packages*
+/data/processed/excluded_records*
+/data/processed/pairwise_disagreement*
+/data/processed/provenance.csv
+/data/processed/range_parse_audit.csv
+/data/processed/package_release_fetch_status.csv
+/data/processed/package_release_universe.csv
+/data/processed/nvd_cpe_package_mappings.csv
+/data/validation/manual_validation_sample.csv

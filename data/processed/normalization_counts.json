@@ -1,0 +1,33 @@
+{
+  "snapshot": "data/raw/snapshots/20261203T023309+0000",
+  "source_counts": {
+    "raw_files": {
+      "github": 38216,
+      "pypa": 7943,
+      "gitlab_legacy": 20317
+    },
+    "eligible_advisory_files": {
+      "github": 6346,
+      "pypa": 2204,
+      "gitlab_legacy": 9233
+    },
+    "eligible_package_rows": {
+      "github": 11676,
+      "pypa": 2204,
+      "gitlab_legacy": 9233
+    },
+    "exclusions_by_reason": {
+      "disclosure date outside 2021-01-01..2025-12-31 or missing": 22922,
+      "no supported npm/PyPI affected package": 24203,
+      "withdrawn advisory": 1567
+    }
+  },
+  "normalized_rows": 23113,
+  "parse_failures": 1,
+  "exclusion_records": 48693,
+  "unique_vulnerability_package_keys": 9567,
+  "eligible_keys": {
+    "npm": 4375,
+    "PyPI": 5192
+  }
+}

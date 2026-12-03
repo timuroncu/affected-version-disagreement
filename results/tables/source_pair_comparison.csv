@@ -1,0 +1,4 @@
+source_pair,n_comparable_keys,n_comparable,n_noncomparable,exact_agreements,disagreements,disagreement_rate,mean_jaccard,median_jaccard,mean_symmetric_difference,median_symmetric_difference
+github|gitlab_legacy,6814,6814,490,4612,2202,0.32315820369826825,0.2569402001078161,0.0,17.292339301438215,0.0
+github|pypa,1856,1856,30,869,987,0.5317887931034483,0.40318663370384333,0.052631578947368474,16.29633620689655,2.0
+gitlab_legacy|pypa,1882,1882,35,1247,635,0.3374070138150903,0.14527935559031643,0.0,8.557917109458023,0.0

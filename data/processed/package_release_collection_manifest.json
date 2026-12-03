@@ -1,0 +1,10 @@
+{
+  "completed_utc": "2026-12-03T02:55:29Z",
+  "cutoff_date": "2026-12-03",
+  "matched_packages_requested": 2634,
+  "packages_retrieved": 2619,
+  "packages_not_found_or_failed": 15,
+  "release_universe_rows": 636971,
+  "release_universe_sha256": "ee686b49438760ae7c723d9dccb2be76e6a61b4ab09bdce508090b5c1fbbf289",
+  "prereleases_and_yanked_retained_for_sensitivity": true
+}
